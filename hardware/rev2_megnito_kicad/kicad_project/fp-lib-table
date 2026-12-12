@@ -1,0 +1,9 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "MMC5983MA")(type "KiCad")(uri "${KIPRJMOD}/../libraries/MMC5983MA/KiCad")(options "")(descr "MagSense custom footprint: MMC5983MA"))
+  (lib (name "PTS815SJG250SMTRLFS")(type "KiCad")(uri "${KIPRJMOD}/../libraries/PTS815SJG250SMTRLFS/KiCad")(options "")(descr "MagSense custom footprint: PTS815SJG250SMTRLFS"))
+  (lib (name "TLT9251VLEXUMA1")(type "KiCad")(uri "${KIPRJMOD}/../libraries/TLT9251VLEXUMA1/KiCad")(options "")(descr "MagSense custom footprint: TLT9251VLEXUMA1"))
+  (lib (name "TPS2115ADRBT")(type "KiCad")(uri "${KIPRJMOD}/../libraries/TPS2115ADRBT/KiCad")(options "")(descr "MagSense custom footprint: TPS2115ADRBT"))
+  (lib (name "TPS7A0233DBVR")(type "KiCad")(uri "${KIPRJMOD}/../libraries/TPS7A0233DBVR/KiCad")(options "")(descr "MagSense custom footprint: TPS7A0233DBVR"))
+  (lib (name "MCP1700-3302E_TO")(type "KiCad")(uri "${KIPRJMOD}/../libraries/MCP1700-3302E_TO/KiCad")(options "")(descr "MagSense custom footprint: MCP1700-3302E_TO"))
+)

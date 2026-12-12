@@ -1,0 +1,29 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "windows-msvc2022-qt6",
+      "displayName": "Windows MSVC 2022 x64 + Qt 6.12.1",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build-msvc2022",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_CXX_COMPILER": "cl.exe",
+        "CMAKE_PREFIX_PATH": "D:/MagSense_DevTools/Qt/6.12.1/msvc2022_64"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "windows-msvc2022-qt6-release",
+      "configurePreset": "windows-msvc2022-qt6"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "windows-msvc2022-qt6-test",
+      "configurePreset": "windows-msvc2022-qt6",
+      "output": { "outputOnFailure": true }
+    }
+  ]
+}

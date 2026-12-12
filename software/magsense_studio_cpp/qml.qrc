@@ -1,0 +1,17 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/Main.qml</file>
+        <file>qml/assets/magsense_logo.png</file>
+        <file>qml/assets/magsense_logo.svg</file>
+        <file>qml/theme/qmldir</file>
+        <file>qml/theme/Theme.qml</file>
+        <file>qml/components/NavBarButton.qml</file>
+        <file>qml/components/PanelCard.qml</file>
+        <file>qml/components/ToolChip.qml</file>
+        <file>qml/views/HomeView.qml</file>
+        <file>qml/views/CameraView.qml</file>
+        <file>qml/views/Field3DView.qml</file>
+        <file>qml/views/DataView.qml</file>
+        <file>qml/views/SettingsView.qml</file>
+    </qresource>
+</RCC>

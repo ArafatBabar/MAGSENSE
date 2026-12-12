@@ -1,0 +1,39 @@
+# Build, KiCad & IDE files
+.pio/
+build/
+build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.user
+*.obj
+*-backups/
+_autosave-*
+*.lck
+*.bak
+fp-info-cache
+
+# Python virtual environments & caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Release binaries, firmware bundles & private keys
+dist/
+*.apk
+*.aab
+*.idsig
+*.jks
+*.keystore
+*.exe
+*.zip
+*.msfw
+*.hex
+*dev_key*.pem
+tools/keys/*dev_key*.pem
+
+# Session recordings
+recordings/*.csv
+recordings/*.json
